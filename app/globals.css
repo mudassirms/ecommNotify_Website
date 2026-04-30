@@ -1,0 +1,255 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── RESET & BASE ─── */
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+body {
+  color: #0f1111;
+  background: #faf9f7;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+    padding-top: 60px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ─── CSS CUSTOM PROPERTIES ─── */
+:root {
+  --amazon-orange: #ff9900;
+  --amazon-dark: #131921;
+  --amazon-blue: #232f3e;
+  --amazon-light-blue: #37475a;
+  --amazon-hover: #febd69;
+  --amazon-bg: #faf9f7;
+  --text-primary: #0f1111;
+  --text-secondary: #565959;
+  --text-muted: #888c8c;
+}
+
+/* ─── KEYFRAME ANIMATIONS ─── */
+
+/* Hero badge dot pulse */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* Problem section tab wobbles */
+@keyframes wobble-a {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(-11deg) translateY(-4px); }
+}
+@keyframes wobble-b {
+  0%, 100% { transform: rotate(7deg); }
+  50% { transform: rotate(10deg) translateY(-5px); }
+}
+@keyframes wobble-c {
+  0%, 100% { transform: rotate(5deg); }
+  50% { transform: rotate(7deg) translateY(-3px); }
+}
+@keyframes wobble-d {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(-9deg) translateY(-4px); }
+}
+
+/* Problem section SVG sweat drops */
+@keyframes sweat-anim {
+  0%, 100% { opacity: 0; transform: translateY(0); }
+  40% { opacity: 0.9; }
+  80% { opacity: 0; transform: translateY(14px); }
+}
+
+/* Marketplace orbit section */
+@keyframes mp-orbit-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes mp-dash-flow {
+  to { stroke-dashoffset: -40; }
+}
+@keyframes mp-ping {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+@keyframes mp-hub-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes mp-badge-pop {
+  0% { opacity: 0; transform: scale(0.7); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* Notifications section ping */
+@keyframes notif-ping {
+  0% { transform: scale(1); opacity: 0.8; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+/* Hero cards float */
+@keyframes hero-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Agency / hub pulse */
+@keyframes agPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+/* Panel slide-in */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Feed item pop */
+@keyframes pop {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Badge pop-in */
+@keyframes badge-pop {
+  0% { opacity: 0; transform: scale(0.8) translateY(8px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ─── ANIMATION UTILITY CLASSES ─── */
+
+/* Pulsing dot (hero badge, live indicators) */
+.pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Hero floating cards */
+.hero-float {
+  animation: hero-float 4s ease-in-out infinite;
+}
+
+/* Problem section tab wobbles */
+.wobble-a {
+  animation: wobble-a 3.2s ease-in-out infinite;
+}
+.wobble-b {
+  animation: wobble-b 2.8s ease-in-out 0.4s infinite;
+}
+.wobble-c {
+  animation: wobble-c 3.5s ease-in-out 0.8s infinite;
+}
+.wobble-d {
+  animation: wobble-d 3s ease-in-out 1.2s infinite;
+}
+
+/* SVG sweat drops */
+.sweat {
+  animation: sweat-anim 2.5s ease-in-out infinite;
+}
+.sweat-2 {
+  animation: sweat-anim 2.5s ease-in-out 0.8s infinite;
+}
+
+/* Marketplace orbit cards */
+.mp-float {
+  animation: mp-orbit-float 3s ease-in-out infinite;
+}
+.mp-dash {
+  stroke-dasharray: 8 6;
+  animation: mp-dash-flow 1.5s linear infinite;
+}
+.mp-ping {
+  animation: mp-ping 1.5s ease-out infinite;
+}
+.badge-pop {
+  animation: badge-pop 0.5s ease-out forwards;
+}
+
+/* Notification live ping */
+.notif-live-ping {
+  animation: notif-ping 1.8s ease-out infinite;
+}
+.notif-live-ping.d2 {
+  animation-delay: 0.66s;
+}
+.notif-live-ping.d3 {
+  animation-delay: 1.33s;
+}
+
+/* Agency live dot */
+.ag-pulse {
+  animation: agPulse 2s ease-in-out infinite;
+}
+
+/* Panel slide in */
+.slide-in {
+  animation: slideIn 0.25s ease both;
+}
+
+/* Feed item pop */
+.pop-in {
+  animation: pop 0.35s ease both;
+}
+
+/* ─── LAYOUT UTILITY CLASSES ─── */
+
+/* Used in multiple components for responsive stacking */
+@media (max-width: 900px) {
+  .stack-mobile {
+    grid-template-columns: 1fr !important;
+  }
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* ─── SCROLLBAR STYLING (optional, matches dark theme) ─── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff9900;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #febd69;
+}
+
+/* ─── FOCUS VISIBLE (accessibility) ─── */
+:focus-visible {
+  outline: 2px solid #ff9900;
+  outline-offset: 2px;
+}
