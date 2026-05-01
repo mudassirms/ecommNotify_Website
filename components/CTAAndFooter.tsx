@@ -159,9 +159,9 @@ export function Footer() {
           style={{
             display: 'flex',
             flexDirection: 'column',
-            alignItems: 'flex-start', // ensures left alignment
+            alignItems: 'flex-start', 
             gap: 6,
-            marginRight: 'auto', // pushes it to left edge
+            marginRight: 'auto', 
           }}
         >
           <img

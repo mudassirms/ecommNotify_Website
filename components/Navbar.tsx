@@ -18,8 +18,8 @@ export default function Navbar() {
       <div
         style={{
           width: '100%',
-          padding: '0 24px', // 🔥 more breathing than 16px
-          height: 64, // 🔥 slightly taller (feels premium)
+          padding: '0 24px', 
+          height: 64, 
           display: 'flex',
           alignItems: 'center',
         }}
@@ -30,7 +30,7 @@ export default function Navbar() {
             src="/assets/ecomm-logo-2.png"
             alt="eCommNotify logo"
             style={{
-              height: 50, // 🔥 slightly bigger
+              height: 50, 
               width: 'auto',
               objectFit: 'contain',
               display: 'block',
@@ -44,7 +44,7 @@ export default function Navbar() {
           style={{
             display: 'flex',
             alignItems: 'center',
-            gap: 32, // 🔥 better spacing
+            gap: 32, 
             marginLeft: 'auto',
           }}
         >
@@ -60,8 +60,8 @@ export default function Navbar() {
               style={{
                 color: '#ccc',
                 textDecoration: 'none',
-                fontSize: 15, // 🔥 slightly bigger
-                fontWeight: 600, // 🔥 stronger
+                fontSize: 15, 
+                fontWeight: 600, 
                 letterSpacing: 0.2,
                 transition: 'color 0.2s',
               }}
@@ -82,7 +82,7 @@ export default function Navbar() {
             style={{
               background: '#ff9900',
               color: '#131921',
-              padding: '10px 26px', // 🔥 bigger button
+              padding: '10px 26px', 
               borderRadius: 8,
               fontSize: 14,
               fontWeight: 800,

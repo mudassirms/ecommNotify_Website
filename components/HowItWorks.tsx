@@ -10,9 +10,7 @@ const styles: Record<string, CSSProperties> = {
   sectionTitle: { fontSize: 32, fontWeight: 700, color: "#111", marginBottom: 12 },
   sectionDesc: { fontSize: 15, color: "#6b7280", margin: "0 auto", maxWidth: 480 },
 
-  // Steps row — relative so the connector line can be absolutely positioned
   stepsWrapper: { position: "relative", margin: "40px 0 0", padding: "0 16px" },
-  // Line centered on 64px circles → top = 32. Starts/ends at circle centers.
   stepsConnector: {
     position: "absolute",
     top: 32,
@@ -81,7 +79,6 @@ const styles: Record<string, CSSProperties> = {
   feedItem: { display: "flex", alignItems: "center", gap: 7, fontSize: 11, color: "#111", padding: "5px 8px", borderRadius: 8, border: "0.5px solid #e5e5e5" },
 };
 
-// ─── Screen content components ────────────────────────────────────────────────
 
 function ScreenStep0() {
   return (
@@ -194,7 +191,6 @@ function ScreenStep3() {
   );
 }
 
-// ─── Step definitions ─────────────────────────────────────────────────────────
 
 type StepDef = {
   title: string;
@@ -257,9 +253,7 @@ export default function HowItWorks() {
         <div style={styles.sectionTitle}>Live in under 5 minutes</div>
         <p style={styles.sectionDesc}>No coding. No complex setup. Connect and start receiving alerts immediately.</p>
 
-        {/* Step cards with connecting orange line */}
         <div style={styles.stepsWrapper}>
-          {/* Horizontal connector line — sits behind circles */}
           <div style={styles.stepsConnector} />
 
           <div style={styles.steps}>
@@ -273,7 +267,6 @@ export default function HowItWorks() {
           </div>
         </div>
 
-        {/* Setup visual — all steps always visible, no interactivity */}
         <div style={styles.wrap}>
           <div style={styles.setupVisual}>
             <div style={styles.setupBar}>
